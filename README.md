@@ -306,36 +306,21 @@ Open the frontend URL in your browser and register or log in to access the appli
 
 ---
 
-## 📸 Screenshots
-
-Explore the MediTrack interface.
-
-### 🔐 Login & Authentication
-
-<!-- Add your login screenshot below -->
-![Login Page](YOUR_LOGIN_SCREENSHOT_URL)
+### 🔐 Login Page
+![Login Page](screenshots/login.png)
+![Authntication](screenshots/Authntication.png)
 
 ### 📊 Admin Dashboard
-
-<!-- Add your admin dashboard screenshot below -->
-![Admin Dashboard](YOUR_ADMIN_DASHBOARD_SCREENSHOT_URL)
+![Admin Dashboard](screenshots/admin-dashboard.png)
 
 ### 👥 Patient Management
-
-<!-- Add your patient management screenshot below -->
-![Patient Management](YOUR_PATIENT_MANAGEMENT_SCREENSHOT_URL)
+![Patient Management](screenshots/patient-management.png)
 
 ### 👨‍⚕️ Doctor Management
-
-<!-- Add your doctor management screenshot below -->
-![Doctor Management](YOUR_DOCTOR_MANAGEMENT_SCREENSHOT_URL)
+![Doctor Management](screenshots/doctor-management.png)
 
 ### 📅 Appointment Management
-
-<!-- Add your appointment screenshot below -->
-![Appointment Management](YOUR_APPOINTMENT_SCREENSHOT_URL)
-
----
+![Appointments](screenshots/appointments.png)
 
 ## 🔮 Future Enhancements
 
