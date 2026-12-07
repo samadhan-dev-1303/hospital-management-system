@@ -15,8 +15,18 @@ public class Patient {
     private String gender;
     private String phone;
     private String disease;
+    @Column(unique = true)
+    private String username;
     
-    public Patient() {
+    public String getUsername() {
+		return username;
+	}
+
+	public void setUsername(String username) {
+		this.username = username;
+	}
+
+	public Patient() {
     }
     
     // Constructor without ID (Naya patient add karne ke liye)
