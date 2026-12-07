@@ -61,41 +61,35 @@ The system implements **Role-Based Access Control (RBAC)**, ensuring that Admins
 ## 🚀 How to Run Locally
 
 ### Prerequisites
-Make sure you have the following installed:
-- [Node.js](https://nodejs.org/) & npm
-- [Java 17 JDK](https://www.oracle.com/java/technologies/javase/jdk17-archive-downloads.html)
-- [MySQL Server](https://dev.mysql.com/downloads/mysql/)
+Make sure you have the following installed: Node.js & npm, Java 17 JDK, MySQL Server.
 
-### Step 1: Clone the Repository
+### Setup Instructions
+
 ```bash
+# Step 1: Clone the Repository
 git clone https://github.com/samadhan-dev-1303/hospital-management-system.git
 cd hospital-management-system
 
+# Step 2: Configure Database
+# 1. Open your MySQL client and create a database named `hospital`.
+# 2. Navigate to `src/main/resources/application.properties`.
+# 3. Update the file with your local MySQL credentials (username and password).
+# (Keep the URL exactly as `jdbc:mysql://localhost:3306/hospital`)
 
-### Step 2: Configure Database
-1. Open your MySQL client and create a database named `hospital`.
-2. Navigate to `src/main/resources/application.properties`.
-3. Update the file with your local MySQL credentials (username and password).
-   *(Keep the URL exactly as `jdbc:mysql://localhost:3306/hospital`)*
-
-### Step 3: Run the Backend
-Open a terminal in the root folder and run:
-```bash
+# Step 3: Run the Backend
+# Open a terminal in the root folder and run:
 mvn clean install
 mvn spring-boot:run
+# Backend will start on http://localhost:8080
 
-### Step 4: Run the Frontend
-Open a new terminal and navigate to the frontend folder:
-
-bash
+# Step 4: Run the Frontend
+# Open a new terminal and navigate to the frontend folder:
 cd frontend
 npm install
 npm run dev
-Frontend will start on http://localhost:5173
+# Frontend will start on http://localhost:5173
 
-📸 Screenshots
-(Yahan apne project ke screenshots ke links daalna)
-
+### 📸 Screenshots
 <div align="center">
 🔐 Login Page
 
@@ -134,5 +128,3 @@ Contributions, issues, and feature requests are welcome!
 Samadhan Suryawanashi
 
 GitHub: @samadhan-dev-1303
-
-<div align="center"> <i>If you liked this project, please give it a ⭐!</i> </div> ```
